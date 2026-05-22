@@ -1,0 +1,77 @@
+body {
+    background-color: rgb(1, 0, 34);
+    color: #ffff00;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Navigation */
+.nav {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.nav a {
+    background-color: #0206ff;
+    color: #ffff00;
+    padding: 10px 20px;
+    margin-left: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    background-color: #e5ff00;
+    color: #0206ff;
+}
+
+/* Rubrik */
+.rubrik {
+    margin-left: 100px;
+    margin-top: 80px;
+    font-size: 40px;
+}
+
+/* Layout */
+.main {
+    display: flex;
+    align-items: flex-start; /* samma höjd */
+    gap: 150px; /* avstånd mellan text och bilder */
+    margin-top: 80px;
+    margin-left: 100px;
+}
+
+/* Text */
+.textbox {
+    width: 400px;
+    line-height: 1.5;
+}
+
+/* Bilder */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.grid img {
+    width: 290px;
+    height: 290px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.grid img:hover {
+    transform: scale(1.05);
+}
+
+.left {
+    display: flex;
+    width: 85%;
+    justify-content: space-between;
+    /* background-color: yellow; */
+    align-items: center;
+}
